@@ -4,13 +4,13 @@ SCOPE OF THIS PRACTICE
     The SIEM that will be used in this lab is going to be WAZUH. The SIEM is running in a VM (Ubuntu Server 22.04)
 
     *We will observe what happens when a file is created, modified or deleted.
-    
+
     *What can we do with that information.
     
 ENTER TO WAZUH (OUR SIEM AND XDR)
     First, the IP address of the VM in which our SIEM is running in is typed into the browser.
     There we can observe the main screen. The user and password is typed.
 
-    ![Entering WAZUH](images/main_screen.png)  
+    ![Entering WAZUH](../File_integrity_monitoring/images/main_screen.png)  
 
 
