@@ -1,7 +1,10 @@
 SCOPE OF THIS PRACTICE
     In this practice it will be seen how we can monitor a given directory or folder within our machine. 
+
     The SIEM that will be used in this lab is going to be WAZUH. The SIEM is running in a VM (Ubuntu Server 22.04)
+
     *We will observe what happens when a file is created, modified or deleted.
+    
     *What can we do with that information.
     
 ENTER TO WAZUH (OUR SIEM AND XDR)
