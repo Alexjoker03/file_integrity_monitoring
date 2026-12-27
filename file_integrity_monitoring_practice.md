@@ -11,6 +11,6 @@ ENTER TO WAZUH (OUR SIEM AND XDR)
     First, the IP address of the VM in which our SIEM is running in is typed into the browser.
     There we can observe the main screen. The user and password is typed.
 
-    ![Entering WAZUH](https://raw.githubusercontent.com/Alexjoker03/file_integrity_monitoring/main/images/main_screen.png))  
+    ![Entering WAZUH](https://raw.githubusercontent.com/Alexjoker03/file_integrity_monitoring/main/images/main_screen.png) 
 
 
